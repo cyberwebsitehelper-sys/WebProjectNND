@@ -1,10 +1,10 @@
-# eSmartPay - Complete Fintech Website
+# Neoplas Fintech - Complete Fintech Website
 
 A professional, fully-responsive fintech platform website with multiple pages, smooth animations, and comprehensive features.
 
 ## Project Overview
 
-This is a complete replication of a fintech payment services platform (similar to esmartpay.co.in) built with modern web technologies. The website includes multiple pages, professional design, and smooth animations throughout.
+This is a complete fintech payment services platform (Neoplas Fintech) built with modern web technologies. The website includes multiple pages, professional design, and smooth animations throughout.
 
 ## Technology Stack
 

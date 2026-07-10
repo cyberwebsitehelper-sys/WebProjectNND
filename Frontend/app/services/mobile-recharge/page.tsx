@@ -19,7 +19,7 @@ export default function MobileRechargePage() {
         'Support for all prepaid mobile operators across India.',
         'Best-in-class success rates with automatic retry on failures.',
         'Save frequently used numbers for one-tap recharges.',
-        'Earn commissions on every recharge as an eSmartPay agent.',
+        'Earn commissions on every recharge as a Neoplas Fintech agent.',
       ]}
       steps={[
         { title: 'Enter details', description: 'Choose the operator and enter the mobile or DTH number.' },

@@ -1,6 +1,6 @@
-# eSmartPay - Fintech Payment Solutions Website
+# Neoplas Fintech - Fintech Payment Solutions Website
 
-A modern, responsive fintech website built with Next.js 16, React 19, Tailwind CSS, and Framer Motion animations. This website showcases a comprehensive fintech platform similar to esmartpay.co.in with beautiful animations and mobile-first design.
+A modern, responsive fintech website built with Next.js 16, React 19, Tailwind CSS, and Framer Motion animations. This website showcases a comprehensive fintech platform for Neoplas Fintech with beautiful animations and mobile-first design.
 
 ## 🎨 Features
 
@@ -85,7 +85,7 @@ A modern, responsive fintech website built with Next.js 16, React 19, Tailwind C
 1. **Clone or download the project**
    ```bash
    git clone <repository-url>
-   cd eSmartPay
+   cd Frontend
    ```
 
 2. **Install dependencies**
@@ -111,7 +111,7 @@ A modern, responsive fintech website built with Next.js 16, React 19, Tailwind C
 ## 📁 Project Structure
 
 ```
-eSmartPay/
+Frontend/
 ├── app/
 │   ├── page.tsx              # Main page with all sections
 │   ├── layout.tsx            # Root layout with metadata
@@ -227,7 +227,7 @@ For issues or questions:
 
 ## 🎉 Credits
 
-Built with modern web technologies and best practices. Inspired by esmartpay.co.in design and functionality.
+Built with modern web technologies and best practices for Neoplas Fintech.
 
 ---
 

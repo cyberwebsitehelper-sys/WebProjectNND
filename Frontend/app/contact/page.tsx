@@ -40,7 +40,7 @@ export default function ContactPage() {
     {
       icon: Mail,
       title: 'Email',
-      value: 'support@esmartpay.in',
+      value: 'support@neoplas.in',
       description: 'We&apos;ll respond within 24 hours'
     },
     {
@@ -305,7 +305,7 @@ export default function ContactPage() {
               },
               {
                 q: 'What are the requirements to become an agent?',
-                a: 'To become an eSmartPay agent, you will need a smartphone and valid KYC documents. A presence across India is beneficial.'
+                a: 'To become a Neoplas Fintech agent, you will need a smartphone and valid KYC documents. A presence across India is beneficial.'
               },
               {
                 q: 'Do you offer 24/7 customer support?',

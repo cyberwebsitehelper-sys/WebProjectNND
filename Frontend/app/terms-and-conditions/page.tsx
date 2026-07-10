@@ -10,7 +10,7 @@ export default function TermsAndConditions() {
       badge="Service Level Agreement"
       title="Terms and"
       highlight="Conditions"
-      intro="Standard operating procedures and legal framework governing the partnership between ISHMART TECHNOGLOBAL SERVICES PRIVATE LIMITED (eSmartPay) and its valued Sub-Users."
+      intro="Standard operating procedures and legal framework governing the partnership between esmartpay Pvt. Ltd (Neoplas Fintech) and its valued Sub-Users."
       lastUpdated="January 2024"
       sections={[
         {
